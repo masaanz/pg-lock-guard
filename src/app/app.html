@@ -1,0 +1,71 @@
+<div class="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-emerald-500/30 selection:text-white">
+  <!-- Top Bar Navigation following 3-Zone Contract -->
+  <app-nav-bar
+    [activeTab]="activeTab()"
+    (tabChanged)="setTab($event)"
+    (quickDemoTriggered)="runDangerousDemo()"
+  />
+
+  <!-- Main Content Viewport -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+    @switch (activeTab()) {
+      @case ('analyzer') {
+        <app-sql-analyzer-view (simulateRequested)="onSimulateSql()" />
+      }
+      @case ('simulator') {
+        <app-lock-simulator-view />
+      }
+      @case ('rules') {
+        <app-rule-matrix-view />
+      }
+      @case ('pr_bot') {
+        <app-pr-bot-view />
+      }
+      @case ('terminal') {
+        <app-terminal-view />
+      }
+      @case ('blueprint') {
+        <app-repo-blueprint-view />
+      }
+    }
+  </main>
+
+  <!-- Quiet, Professional Footer -->
+  <footer class="border-t border-slate-900 bg-slate-950/80 text-xs text-slate-500 py-6 px-6 mt-12">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="font-bold text-slate-400 font-mono">pg-lock-guard</span>
+        <span aria-hidden="true" class="text-slate-700">·</span>
+        <span>PostgreSQL Migration Lock Guard Open-Source Blueprint</span>
+        <span aria-hidden="true" class="text-slate-700">·</span>
+        <span>MIT License</span>
+      </div>
+
+      <div class="flex items-center gap-4 text-slate-400">
+        <button
+          type="button"
+          (click)="setTab('blueprint')"
+          class="hover:text-emerald-400 transition-colors cursor-pointer"
+        >
+          Repository Blueprint
+        </button>
+        <span aria-hidden="true" class="text-slate-700">·</span>
+        <button
+          type="button"
+          (click)="setTab('rules')"
+          class="hover:text-emerald-400 transition-colors cursor-pointer"
+        >
+          Rules Matrix (PG001–PG010)
+        </button>
+        <span aria-hidden="true" class="text-slate-700">·</span>
+        <button
+          type="button"
+          (click)="setTab('terminal')"
+          class="hover:text-emerald-400 transition-colors cursor-pointer"
+        >
+          CLI Simulator
+        </button>
+      </div>
+    </div>
+  </footer>
+</div>

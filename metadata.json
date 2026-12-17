@@ -1,0 +1,6 @@
+{
+  "name": "pg-lock-guard",
+  "description": "PostgreSQL Migration Lock Guard — Prevent dangerous DDL locks and cascading production outages in CI/CD with AST analysis, dynamic lock simulation, and safe migration rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
