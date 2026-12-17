@@ -1,6 +1,6 @@
 # pg-lock-guard — PostgreSQL Migration Lock Guard
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12--16+-336791.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Go Version](https://img.shields.io/badge/Go-1.22+-00ADD8.svg?logo=go&logoColor=white)](https://golang.org/)
 

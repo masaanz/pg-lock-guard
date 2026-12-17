@@ -545,5 +545,17 @@ lint:
 
 docker:
 \tdocker build -t pglockguard:latest .`
+  },
+  {
+    path: 'LICENSE',
+    name: 'LICENSE',
+    language: 'plaintext',
+    description: 'Open source project license terms',
+    content: `MIT License
+
+Copyright (c) 2026 pg-lock-guard contributors
+
+This software is distributed under the terms of the MIT License.
+For full legal terms and conditions, refer to https://opensource.org/licenses/MIT`
   }
 ];
